@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="小六英文自我介紹填充工作紙。資料只存在學生自己的裝置。">
+  <title>P6 Interview · 英文自我介紹填充工作紙</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230c4f4b'/%3E%3Ctext x='8' y='12' text-anchor='middle' font-size='8' fill='white' font-family='sans-serif'%3EP6%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero no-print">
+      <p class="kicker">小六面試練習</p>
+      <h1>P6 Interview · 英文自我介紹填充工作紙</h1>
+      <p>點選按鈕再改字，英文自我介紹會即時合成。按鈕上的中文只是提示，文章只輸出英文。不設評分。</p>
+      <a class="jump" href="#preview">跳到英文預覽同按鈕</a>
+    </header>
+
+    <section class="privacy no-print" id="privacy-note">
+      <p><strong>私隱提示：</strong>你填寫的內容只會存在這部裝置的瀏覽器（localStorage），不會上傳伺服器，不會登入，也不會交到網上。</p>
+      <p class="save-status" id="save-status" role="status">尚未寫入草稿。</p>
+    </section>
+
+    <div class="layout">
+      <form class="form-col no-print" id="worksheet" autocomplete="off" novalidate>
+        <section class="card" aria-labelledby="sec-greeting">
+          <h2 id="sec-greeting">1. 招呼語</h2>
+          <p class="hint">選一項。預設是 Good morning。點選後可直接改字。</p>
+          <div class="chips" id="greeting-group" role="radiogroup" aria-labelledby="sec-greeting">
+            <button type="button" class="chip is-selected" data-group="greeting" data-value="Good morning" role="radio" aria-checked="true">
+              <span class="en">Good morning</span>
+              <span class="zh">早晨</span>
+            </button>
+            <button type="button" class="chip" data-group="greeting" data-value="Good afternoon" role="radio" aria-checked="false">
+              <span class="en">Good afternoon</span>
+              <span class="zh">午安</span>
+            </button>
+          </div>
+          <label class="field">
+            <span>招呼語（可直接修改）</span>
+            <input id="greeting-text" type="text" name="greeting" lang="en" autocomplete="off" spellcheck="false" value="Good morning" maxlength="40">
+          </label>
+        </section>
+
+        <section class="card" aria-labelledby="sec-basic">
+          <h2 id="sec-basic">2. 基本資料</h2>
+          <p class="hint">請填英文。名字只填英文名，不用填全名、班別或學號。</p>
+          <div class="basic-grid">
+            <label class="field">
+              <span>英文名字</span>
+              <input id="english-name" type="text" name="english_name" lang="en" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="例如 Peter" maxlength="80">
+            </label>
+            <label class="field">
+              <span>年齡</span>
+              <input id="age" type="text" name="age" lang="en" inputmode="text" autocomplete="off" placeholder="例如 11" maxlength="20" aria-describedby="age-hint">
+            </label>
+            <label class="field full">
+              <span>現讀小學英文名稱</span>
+              <input id="primary-school" type="text" name="primary_school" lang="en" autocomplete="off" spellcheck="false" placeholder="例如 ABC Primary School" maxlength="160">
+            </label>
+          </div>
+          <p class="hint" id="age-hint">年齡只填數字或英文，例如 11。不用寫 years old，也不用加句號。</p>
+        </section>
+
+        <section class="card" aria-labelledby="sec-traits">
+          <h2 id="sec-traits">3. 性格形容詞</h2>
+          <p class="hint">建議選 2–3 個。先點的字會排前面，用來決定 a 或 an。active、honest，或以 a、e、i、o、u 開頭（useful、unique 等除外）會用 an。點選後可在下面直接改字。兩個寫成 A and B；三個或以上寫成 A, B, and C。</p>
+          <div class="chips" role="group" aria-labelledby="sec-traits">
+            <button type="button" class="chip" data-group="traits" data-value="friendly" aria-pressed="false"><span class="en">friendly</span><span class="zh">友善的</span></button>
+            <button type="button" class="chip" data-group="traits" data-value="helpful" aria-pressed="false"><span class="en">helpful</span><span class="zh">樂於助人的</span></button>
+            <button type="button" class="chip" data-group="traits" data-value="hardworking" aria-pressed="false"><span class="en">hardworking</span><span class="zh">勤力的</span></button>
+            <button type="button" class="chip" data-group="traits" data-value="cheerful" aria-pressed="false"><span class="en">cheerful</span><span class="zh">開朗的</span></button>
+            <button type="button" class="chip" data-group="traits" data-value="polite" aria-pressed="false"><span class="en">polite</span><span class="zh">有禮貌的</span></button>
+            <button type="button" class="chip" data-group="traits" data-value="kind" aria-pressed="false"><span class="en">kind</span><span class="zh">善良的</span></button>
+            <button type="button" class="chip" data-group="traits" data-value="honest" aria-pressed="false"><span class="en">honest</span><span class="zh">誠實的</span></button>
+            <button type="button" class="chip" data-group="traits" data-value="active" aria-pressed="false"><span class="en">active</span><span class="zh">活躍的</span></button>
+            <button type="button" class="chip" data-group="traits" data-value="patient" aria-pressed="false"><span class="en">patient</span><span class="zh">有耐性的</span></button>
+            <button type="button" class="chip" data-group="traits" data-value="creative" aria-pressed="false"><span class="en">creative</span><span class="zh">有創意的</span></button>
+          </div>
+          <label class="field">
+            <span>已選／自己填（可直接修改）</span>
+            <input id="traits-text" type="text" name="traits" lang="en" autocomplete="off" spellcheck="true" placeholder="點按鈕或自己填，用逗號分隔，例如 curious, brave" maxlength="300" aria-describedby="traits-fragment">
+          </label>
+          <p class="fragment" id="traits-fragment" lang="en-GB">選擇或填寫後，這裡會顯示用 a 還是 an。</p>
+        </section>
+
+        <section class="card" aria-labelledby="sec-subject">
+          <h2 id="sec-subject">4. 最喜歡的科目</h2>
+          <p class="hint">選一項，或自己填。點選後可直接改字。</p>
+          <div class="chips" role="group" aria-labelledby="sec-subject">
+            <button type="button" class="chip" data-group="subject" data-value="English" aria-pressed="false"><span class="en">English</span><span class="zh">英文</span></button>
+            <button type="button" class="chip" data-group="subject" data-value="Mathematics" aria-pressed="false"><span class="en">Mathematics</span><span class="zh">數學</span></button>
+            <button type="button" class="chip" data-group="subject" data-value="General Studies" aria-pressed="false"><span class="en">General Studies</span><span class="zh">常識</span></button>
+            <button type="button" class="chip" data-group="subject" data-value="Science" aria-pressed="false"><span class="en">Science</span><span class="zh">科學</span></button>
+            <button type="button" class="chip" data-group="subject" data-value="Chinese" aria-pressed="false"><span class="en">Chinese</span><span class="zh">中文</span></button>
+            <button type="button" class="chip" data-group="subject" data-value="Visual Arts" aria-pressed="false"><span class="en">Visual Arts</span><span class="zh">視覺藝術</span></button>
+            <button type="button" class="chip" data-group="subject" data-value="Music" aria-pressed="false"><span class="en">Music</span><span class="zh">音樂</span></button>
+            <button type="button" class="chip" data-group="subject" data-value="P.E." aria-pressed="false"><span class="en">P.E.</span><span class="zh">體育</span></button>
+            <button type="button" class="chip" data-group="subject" data-value="Computer Studies" aria-pressed="false"><span class="en">Computer Studies</span><span class="zh">電腦</span></button>
+          </div>
+          <label class="field">
+            <span>科目（可直接修改）</span>
+            <input id="favourite-subject" type="text" name="favourite_subject" lang="en" autocomplete="off" spellcheck="true" placeholder="或自己填科目名稱" maxlength="120">
+          </label>
+        </section>
+
+        <section class="card" aria-labelledby="sec-reason">
+          <h2 id="sec-reason">5. 喜歡這個科目的原因</h2>
+          <p class="hint">點一句會填入下面的框，然後可以改字。不用自己加 because，也不用加句號。如果寫了，合成時會自動去掉，避免 because because。</p>
+          <div class="chips" role="group" aria-labelledby="sec-reason">
+            <button type="button" class="chip" data-group="reason" data-value="I enjoy solving problems" aria-pressed="false"><span class="en">I enjoy solving problems</span><span class="zh">我喜歡解決難題</span></button>
+            <button type="button" class="chip" data-group="reason" data-value="I love doing experiments and projects" aria-pressed="false"><span class="en">I love doing experiments and projects</span><span class="zh">我喜歡做實驗和專題</span></button>
+            <button type="button" class="chip" data-group="reason" data-value="it helps me share my ideas" aria-pressed="false"><span class="en">it helps me share my ideas</span><span class="zh">它幫我表達想法</span></button>
+            <button type="button" class="chip" data-group="reason" data-value="I like learning about the world" aria-pressed="false"><span class="en">I like learning about the world</span><span class="zh">我喜歡認識世界</span></button>
+            <button type="button" class="chip" data-group="reason" data-value="it is fun and interesting" aria-pressed="false"><span class="en">it is fun and interesting</span><span class="zh">它很有趣</span></button>
+          </div>
+          <label class="field">
+            <span>原因（可直接修改）</span>
+            <textarea id="subject-reason" name="subject_reason" lang="en" rows="3" autocomplete="off" spellcheck="true" placeholder="點上面的句子，或自己寫原因" maxlength="500" aria-describedby="reason-fragment"></textarea>
+          </label>
+          <p class="fragment" id="reason-fragment" lang="en-GB">寫原因後，這裡會顯示 because 後面的英文。</p>
+        </section>
+
+        <section class="card" aria-labelledby="sec-extra">
+          <h2 id="sec-extra">6. 興趣或課外活動</h2>
+          <p class="hint">建議選 1–3 項。點選後會加一行，你可以直接改字，也可以寫自己真實做過的事。多項會用逗號和 and 串好。</p>
+          <div class="chips" role="group" aria-labelledby="sec-extra">
+            <button type="button" class="chip" data-group="activities" data-value="playing basketball" aria-pressed="false"><span class="en">playing basketball</span><span class="zh">打籃球</span></button>
+            <button type="button" class="chip" data-group="activities" data-value="playing badminton" aria-pressed="false"><span class="en">playing badminton</span><span class="zh">打羽毛球</span></button>
+            <button type="button" class="chip" data-group="activities" data-value="swimming" aria-pressed="false"><span class="en">swimming</span><span class="zh">游泳</span></button>
+            <button type="button" class="chip" data-group="activities" data-value="joining the speech festival" aria-pressed="false"><span class="en">joining the speech festival</span><span class="zh">參加朗誦節</span></button>
+            <button type="button" class="chip" data-group="activities" data-value="reading English storybooks" aria-pressed="false"><span class="en">reading English storybooks</span><span class="zh">看英文故事書</span></button>
+            <button type="button" class="chip" data-group="activities" data-value="doing science experiments" aria-pressed="false"><span class="en">doing science experiments</span><span class="zh">做科學實驗</span></button>
+            <button type="button" class="chip" data-group="activities" data-value="coding and robotics" aria-pressed="false"><span class="en">coding and robotics</span><span class="zh">編程和機械人</span></button>
+            <button type="button" class="chip" data-group="activities" data-value="playing the piano" aria-pressed="false"><span class="en">playing the piano</span><span class="zh">彈鋼琴</span></button>
+            <button type="button" class="chip" data-group="activities" data-value="singing in the school choir" aria-pressed="false"><span class="en">singing in the school choir</span><span class="zh">參加合唱團</span></button>
+            <button type="button" class="chip" data-group="activities" data-value="drawing and painting" aria-pressed="false"><span class="en">drawing and painting</span><span class="zh">畫畫</span></button>
+            <button type="button" class="chip" data-group="activities" data-value="helping in volunteer work" aria-pressed="false"><span class="en">helping in volunteer work</span><span class="zh">做義工</span></button>
+          </div>
+          <label class="field">
+            <span>已選活動／自己補充（可直接修改）</span>
+            <textarea id="extracurricular-text" name="extracurricular" lang="en" rows="5" autocomplete="off" spellcheck="true" placeholder="寫自己真實做過的事。一行一項，例如 playing basketball every Saturday" maxlength="1000"></textarea>
+          </label>
+        </section>
+
+        <section class="card" aria-labelledby="sec-skills">
+          <h2 id="sec-skills">7. 從這些經歷學到的事</h2>
+          <p class="hint">建議選 2 個。這些字會接在 the importance of 後面。點選後可直接改字，多過一個請用逗號分隔。</p>
+          <div class="chips" role="group" aria-labelledby="sec-skills">
+            <button type="button" class="chip" data-group="skills" data-value="teamwork" aria-pressed="false"><span class="en">teamwork</span><span class="zh">團隊合作</span></button>
+            <button type="button" class="chip" data-group="skills" data-value="hard work" aria-pressed="false"><span class="en">hard work</span><span class="zh">努力付出</span></button>
+            <button type="button" class="chip" data-group="skills" data-value="patience" aria-pressed="false"><span class="en">patience</span><span class="zh">耐性</span></button>
+            <button type="button" class="chip" data-group="skills" data-value="never giving up" aria-pressed="false"><span class="en">never giving up</span><span class="zh">永不放棄</span></button>
+            <button type="button" class="chip" data-group="skills" data-value="helping others" aria-pressed="false"><span class="en">helping others</span><span class="zh">幫助別人</span></button>
+            <button type="button" class="chip" data-group="skills" data-value="sharing" aria-pressed="false"><span class="en">sharing</span><span class="zh">分享</span></button>
+            <button type="button" class="chip" data-group="skills" data-value="listening to others" aria-pressed="false"><span class="en">listening to others</span><span class="zh">聆聽別人</span></button>
+            <button type="button" class="chip" data-group="skills" data-value="being brave" aria-pressed="false"><span class="en">being brave</span><span class="zh">勇敢</span></button>
+            <button type="button" class="chip" data-group="skills" data-value="trying my best" aria-pressed="false"><span class="en">trying my best</span><span class="zh">盡力而為</span></button>
+          </div>
+          <label class="field">
+            <span>已選／自己填（可直接修改）</span>
+            <input id="skills-text" type="text" name="skills_learned" lang="en" autocomplete="off" spellcheck="true" placeholder="點按鈕或自己填，例如 taking care of my classmates" maxlength="400">
+          </label>
+        </section>
+
+        <section class="card" aria-labelledby="sec-school">
+          <h2 id="sec-school">8. 目標中學</h2>
+          <p class="hint">未決定可以留空。留空時，文章會自動用 the school。</p>
+          <label class="field">
+            <span>目標中學英文名稱</span>
+            <input id="target-school" type="text" name="target_school" lang="en" autocomplete="off" spellcheck="false" placeholder="例如 ABC Secondary School" maxlength="160">
+          </label>
+          <button type="button" class="quick" id="fill-the-school">未決定，先填 the school</button>
+        </section>
+      </form>
+
+      <div class="preview-col" id="preview">
+        <h2 class="print-only" lang="en-GB">Self-introduction</h2>
+        <div class="preview-card">
+          <div class="no-print">
+            <h2>即時英文預覽</h2>
+            <p class="hint">下面是完整的英式英文自我介紹，會隨你填寫即時更新。</p>
+            <div id="reminder" class="reminder missing" role="status" aria-live="polite"></div>
+          </div>
+          <article class="essay" id="essay" lang="en-GB"></article>
+          <div class="actions no-print">
+            <button type="button" class="action primary" id="copy-btn">一鍵複製全文</button>
+            <button type="button" class="action primary" id="download-btn">下載 HTML 檔</button>
+            <button type="button" class="action secondary" id="print-btn">列印／存 PDF</button>
+            <button type="button" class="action secondary" id="speak-btn">朗讀英文</button>
+            <button type="button" class="action secondary" id="stop-btn">停止朗讀</button>
+            <button type="button" class="action danger" id="reset-btn">重設／清除草稿</button>
+          </div>
+          <p id="speech-note" class="speech-note no-print" hidden>這部瀏覽器未能朗讀英文。你可以仍複製全文、下載 HTML 或列印。</p>
+          <p id="feedback" class="feedback no-print" role="status" aria-live="polite" hidden></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <textarea id="copy-helper" class="copy-helper" tabindex="-1" aria-hidden="true" hidden></textarea>
+
+  <dialog id="reset-dialog" class="no-print" aria-labelledby="reset-title">
+    <p id="reset-title">確定要清除所有已填內容，並刪除這部裝置上的草稿嗎？清除後不能還原。</p>
+    <div class="dialog-actions">
+      <button type="button" class="action secondary" id="cancel-reset">返回</button>
+      <button type="button" class="action danger" id="confirm-reset">清除草稿</button>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="privacy">請啟用 JavaScript，才能即時合成英文、儲存草稿和朗讀。</p>
+  </noscript>
+  <script src="js/app.js"></script>
+</body>
+</html>
